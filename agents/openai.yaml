@@ -1,6 +1,6 @@
 interface:
   display_name: "/xxd-panel-098"
-  short_description: "稚拙水彩书：把照片重讲成墨线松动、水彩越线、色彩明快的拟朴素绘本页"
+  short_description: "清亮水彩块·松散墨线勾边·手绘同学录：把照片重讲成墨线松动、水彩越线、色彩明快的拟朴素绘本页"
   default_prompt: "Use $xxd-panel-098 to turn my photo into Naive Watercolor Book artwork."
 
 policy:

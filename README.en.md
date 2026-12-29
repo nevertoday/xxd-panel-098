@@ -1,6 +1,6 @@
 <div align="center">
 
-# XXD Panel 098｜Naive Watercolor Book
+# XXD Panel 098｜Bright Watercolour · Loose Ink Lines · Hand-Drawn Yearbook
 
 **Retells a photo as a bright, loose, deliberately imperfect picture-book page.**
 
@@ -19,10 +19,31 @@
 
 ## What it is
 
+An orange-and-white cat sits on an empty seat, and stars and hearts appear around the edge of a stark poster. Using loose black ink lines and watercolour that spills outside the outlines, it retells each photo.
+
+**What to look for**
+
+<table>
+  <tr>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-05.png" alt="A stadium under the hair tips"><br><strong>A stadium under the hair tips</strong><br>In the blonde close-up, tiny pink hearts line the bottom edge. Just above them sits a domed stadium, barely wider than the pink flower right beside it. With such a wild gap in scale, a huge venue shrinks into a little model.</td>
+    <td valign="top" width="50%"><img src="./assets/examples/sample-07.png" alt="Friday with no brakes"><br><strong>Friday with no brakes</strong><br>In the one with the person leaping in a suit, they're frozen mid-air, yet still look like they're charging forward. An orange cat has been added beneath their legs, bolting the same way with thin black motion lines trailing behind its back legs. Those lines, paired with the orange-yellow brush marks underfoot, push a frozen stride into a run.</td>
+  </tr>
+</table>
+
+**Steal this trick:** Add one thing that was never in the photo: a cat on an empty seat, or one darting out by someone's leaping feet. Placed close to the main subject and kept a bit smaller, it gives an ordinary photo a story. If you're drawing your own balcony, a single sparrow on the railing is plenty.
+
+Copy this line:
+
+> Naïve watercolour illustration with loose black ink lines; flat watercolour washes that don't fill every outline, keeping visible brush marks, overspill, and exposed paper; clear colours paired with a short phrase in naïve hand-drawn lettering.
+
+**When to use it:** Empty seats, portrait close-ups, and group shots all work, and posters that already have text on them are easy to rework too.
+
+**Formerly:** Naive Watercolor Book<br>**Keywords:** Loose ink lines · Flat watercolour · Symbolic shapes · Naive perspective · Bright photo colours · Naive hand lettering
+
+### Good to know
+
 A Skill for AI agents such as Claude Code and Codex. Give it a photo and it paints a finished PNG following the original Panel 098 prompt.
 
-- **What it looks like:** The subject becomes a few easy-to-read symbols drawn in thin, loose ink lines that lean, repeat and leave gaps, with scale and perspective bent to suit the story. Colour goes on as flat watercolour or gouache-like washes that spill past the lines and leave brush marks and paper white. The colours come from the brightest parts of the photo, remixed into sky blue, fresh green, lemon yellow and coral pink over wide pale paper. Elements are rearranged around one story, circling, stacking or repeating into a small imagined world without filling every corner. Text is clumsy hand lettering of varied size and tilt, growing along the subject or the empty space.
-- **Keywords:** Loose ink lines · Flat watercolour · Symbolic shapes · Naive perspective · Bright photo colours · Naive hand lettering
 - **What you can make:** A top–bottom comparison (photo above, design below), a left–right comparison, the design alone, or a wallpaper set for phone, tablet, desktop and watch. Pick several at once, at any ratio or exact pixel size.
 - **What it is not:** Not a filter and not a template: every image is redrawn from your photo, and each photo is its own job.
 
